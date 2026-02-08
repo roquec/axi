@@ -1,0 +1,17 @@
+<Project>
+
+    <PropertyGroup>
+        <Authors>Alberto Roque Carrizo Fernández</Authors>
+        <Copyright>©2025 Roque Carrizo</Copyright>
+        <Description>Axi - Lightweight, UI-agnostic state model for .NET desktop applications.</Description>
+    </PropertyGroup>
+
+    <PropertyGroup>
+        <TargetFramework>netstandard2.0</TargetFramework>
+        <LangVersion>14</LangVersion>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+        <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    </PropertyGroup>
+
+</Project>
